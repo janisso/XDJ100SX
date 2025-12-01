@@ -266,7 +266,7 @@ WPushButton[value="1"] {
 }
 
 #DeckTrackTime[highlight="1"] {
-  color: transparent;
+  color: #FFA600;
 }
 
 #DeckTrackTimeMinimal{
@@ -280,7 +280,7 @@ WPushButton[value="1"] {
 }
 
 #DeckTrackTimeMini[highlight="1"] {
-  color: transparent;
+  color: #FFA600;
 }
 
 #DeckTrackNumberContainer {

@@ -145,7 +145,7 @@
                                           <Connection>
                                             <ConfigKey>[Controls],ShowDurationRemaining</ConfigKey>
                                             <Transform>
-                                              <IsEqual>2</IsEqual>
+                                              <IsEqual>1</IsEqual>
                                             </Transform>
                                             <BindProperty>highlight</BindProperty>
                                           </Connection>
@@ -461,4 +461,3 @@
     </Children>
   </WidgetGroup>
 </Template>
-
